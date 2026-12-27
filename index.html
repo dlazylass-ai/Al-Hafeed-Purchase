@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AL-HAFEED | PURCHASE</title>
+<style>
+:root{--green:#526b45;--green2:#71865d;--olive:#a3a77a;--cream:#f5f5ef;--ink:#263126;--muted:#788174;--line:#e4e8df;--white:#fff;--gold:#c49b52;--red:#b85d54;--blue:#607d91}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Tahoma,Arial,sans-serif}
+.app{display:flex;min-height:100vh}.sidebar{width:248px;background:#344b35;color:#fff;padding:24px 16px;display:flex;flex-direction:column;gap:26px}
+.brand{display:flex;align-items:center;gap:12px;padding:4px 8px 18px;border-bottom:1px solid #ffffff26}.logo{width:46px;height:46px;border:1px solid #ffffff80;border-radius:14px;display:grid;place-items:center;font-weight:bold;font-size:17px;color:#e8edda}.brand b{display:block;font-size:15px;letter-spacing:.8px}.brand small{display:block;color:#c7d0bf;font-size:10px;margin-top:5px;letter-spacing:1.5px}
+.navlabel{font-size:10px;color:#bdc9b6;padding:0 12px;margin-bottom:8px}.nav{display:grid;gap:5px}.nav button{border:0;background:transparent;color:#e3e9df;text-align:right;padding:12px 13px;border-radius:10px;font:inherit;cursor:pointer;display:flex;align-items:center;gap:12px;font-size:13px}.nav button:hover,.nav button.active{background:#ffffff1c;color:#fff}.nav .ico{width:20px;text-align:center;font-size:16px}.sidefoot{margin-top:auto;color:#c7d0bf;font-size:11px;line-height:1.8;padding:12px;border-top:1px solid #ffffff26}
+main{flex:1;min-width:0}.topbar{height:74px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 34px}.crumb{font-size:13px;color:var(--muted)}.user{display:flex;align-items:center;gap:10px;font-size:12px}.avatar{width:34px;height:34px;border-radius:50%;background:#e7ecdf;color:var(--green);display:grid;place-items:center;font-weight:bold}
+.content{padding:30px 34px;max-width:1500px;margin:auto}.pagehead{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:24px}.pagehead h1{font-size:24px;margin:0 0 8px}.pagehead p{color:var(--muted);font-size:12px;margin:0}.btn{border:0;border-radius:9px;padding:11px 16px;font:inherit;font-size:12px;cursor:pointer}.primary{background:var(--green);color:#fff}.primary:hover{background:#40583b}.secondary{background:#fff;border:1px solid var(--line);color:var(--ink)}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:22px}.stat,.panel{background:#fff;border:1px solid var(--line);border-radius:13px}.stat{padding:18px}.stat .top{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.stat .num{font-size:27px;font-weight:bold;margin:14px 0 6px}.stat small{font-size:10px;color:var(--muted)}.stat .symbol{width:34px;height:34px;border-radius:10px;background:#edf1e8;display:grid;place-items:center;color:var(--green);font-size:17px}
+.grid2{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}.panel{padding:19px;margin-bottom:16px}.panelhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.panel h3{font-size:14px;margin:0}.muted{color:var(--muted);font-size:11px}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:11px;white-space:nowrap}th{text-align:right;color:var(--muted);font-weight:normal;background:#fafbf8}th,td{padding:13px 12px;border-bottom:1px solid #edf0ea}tbody tr:last-child td{border-bottom:0}.status{display:inline-block;padding:5px 9px;border-radius:20px;font-size:10px;background:#f3efe3;color:#96743c}.status.green{background:#eaf1e7;color:#4f7047}.status.blue{background:#eaf0f4;color:#57788d}.status.red{background:#f8ecea;color:#a6544c}
+.quick{display:grid;grid-template-columns:1fr 1fr;gap:10px}.quick button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:14px;text-align:right;cursor:pointer;font:inherit}.quick b{display:block;font-size:12px;margin-bottom:6px}.quick span{font-size:10px;color:var(--muted)}.quick button:hover{border-color:var(--green2);background:#fbfcf9}
+.barlist{display:grid;gap:14px}.barrow{display:grid;grid-template-columns:100px 1fr 35px;gap:10px;align-items:center;font-size:11px}.track{height:8px;background:#edf0e9;border-radius:10px;overflow:hidden}.fill{height:100%;background:var(--green2);border-radius:10px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:15px}.toolbar input,.toolbar select,.field input,.field select,.field textarea{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:#fff;font:inherit;font-size:11px;color:var(--ink)}.toolbar input{min-width:220px}.field{display:grid;gap:7px;margin-bottom:14px}.field label{font-size:11px;color:var(--muted)}.field input,.field select,.field textarea{width:100%}
+.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.notice{padding:13px 15px;border-radius:9px;background:#f5f6ef;color:#66735e;font-size:11px;line-height:1.8;margin-bottom:18px}
+.empty{padding:36px;text-align:center;color:var(--muted);font-size:12px}.hidden{display:none!important}
+.modalback{position:fixed;inset:0;background:#18251db0;display:grid;place-items:center;padding:20px;z-index:5}.modal{background:#fff;border-radius:15px;padding:24px;width:min(560px,100%);max-height:90vh;overflow:auto}.modalhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.modalhead h2{font-size:17px;margin:0}.x{border:0;background:#f2f4ef;border-radius:8px;width:32px;height:32px;cursor:pointer}
+.toast{position:fixed;bottom:22px;left:22px;background:#263c2b;color:#fff;padding:12px 17px;border-radius:9px;font-size:12px;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}
+footer{text-align:center;color:#9aa294;font-size:10px;padding:24px}
+@media(max-width:900px){.sidebar{width:205px}.content{padding:24px 18px}.topbar{padding:0 18px}.cards{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}}
+@media(max-width:620px){.app{display:block}.sidebar{width:100%;padding:12px;gap:10px}.brand{padding:4px 6px 10px}.nav{display:flex;overflow:auto}.navlabel,.sidefoot{display:none}.nav button{white-space:nowrap;padding:9px}.topbar{height:58px}.content{padding:20px 13px}.pagehead{align-items:center}.pagehead h1{font-size:20px}.cards{gap:9px}.stat{padding:13px}.stat .num{font-size:23px}.formgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+ <div class="brand"><div class="logo">H</div><div><b>AL-HAFEED</b><small>PURCHASE MANAGEMENT</small></div></div>
+ <div><div class="navlabel">القائمة الرئيسية</div><nav class="nav">
+ <button class="active" data-page="dashboard"><span class="ico">▦</span>لوحة التحكم</button>
+ <button data-page="requests"><span class="ico">▤</span>طلبات الشراء</button>
+ <button data-page="orders"><span class="ico">▣</span>أوامر الشراء</button>
+ <button data-page="suppliers"><span class="ico">♧</span>الموردون</button>
+ <button data-page="materials"><span class="ico">◫</span>المواد والأصناف</button>
+ <button data-page="receiving"><span class="ico">⇩</span>الاستلام والفواتير</button>
+ <button data-page="reports"><span class="ico">▥</span>التقارير</button>
+ </nav></div>
+ <div class="sidefoot">نسخة تجريبية للعرض الإداري<br>Demo • بيانات افتراضية فقط</div>
+</aside>
+<main>
+ <header class="topbar"><div class="crumb">الحفيد <span style="color:#b2b9ad">/</span> <span id="crumb">لوحة التحكم</span></div><div class="user"><div class="avatar">د</div><div><b>مديرة المشتريات</b><div class="muted">حساب تجريبي</div></div></div></header>
+ <div class="content">
+  <section id="dashboard" class="page">
+   <div class="pagehead"><div><h1>صباح الخير، دلال</h1><p>ملخص حركة المشتريات ومتابعة العمليات في مصنع الحفيد.</p></div><button class="btn primary" onclick="openRequest()">＋ إنشاء طلب شراء</button></div>
+   <div class="cards">
+    <div class="stat"><div class="top"><span>طلبات بانتظار الموافقة</span><span class="symbol">◷</span></div><div class="num">08</div><small>تحتاج إلى متابعة</small></div>
+    <div class="stat"><div class="top"><span>أوامر شراء مفتوحة</span><span class="symbol">▣</span></div><div class="num">12</div><small>قيد التوريد أو التنفيذ</small></div>
+    <div class="stat"><div class="top"><span>موردون معتمدون</span><span class="symbol">♧</span></div><div class="num">34</div><small>ضمن قاعدة بيانات الموردين</small></div>
+    <div class="stat"><div class="top"><span>توفير هذا الشهر</span><span class="symbol">₪</span></div><div class="num">₪ 8,450</div><small>مقارنة بعروض الأسعار الأولية</small></div>
+   </div>
+   <div class="grid2">
+    <div class="panel"><div class="panelhead"><h3>أحدث طلبات الشراء</h3><button class="btn secondary" onclick="showPage('requests')">عرض الكل</button></div><div class="tablewrap"><table><thead><tr><th>رقم الطلب</th><th>القسم</th><th>تاريخ الطلب</th><th>الحالة</th></tr></thead><tbody>
+    <tr><td>PR-2026-0148</td><td>الإنتاج</td><td>27/12/2026</td><td><span class="status">بانتظار الموافقة</span></td></tr><tr><td>PR-2026-0147</td><td>الصيانة</td><td>26/12/2026</td><td><span class="status green">تمت الموافقة</span></td></tr><tr><td>PR-2026-0146</td><td>الجودة</td><td>25/12/2026</td><td><span class="status blue">قيد التسعير</span></td></tr><tr><td>PR-2026-0145</td><td>الإنتاج</td><td>24/12/2026</td><td><span class="status green">تم إصدار أمر شراء</span></td></tr>
+    </tbody></table></div></div>
+    <div class="panel"><div class="panelhead"><h3>اختصارات سريعة</h3><span class="muted">الوصول السريع</span></div><div class="quick">
+    <button onclick="openRequest()"><b>＋ طلب شراء جديد</b><span>تسجيل احتياج قسم</span></button><button onclick="showPage('suppliers')"><b>♧ ملف مورد</b><span>استعراض الموردين</span></button><button onclick="showPage('orders')"><b>▣ أوامر الشراء</b><span>متابعة التوريدات</span></button><button onclick="showPage('reports')"><b>▥ التقارير</b><span>مؤشرات الأداء</span></button>
+    </div></div>
+   </div>
+   <div class="panel"><div class="panelhead"><h3>متابعة حالة الطلبات</h3><span class="muted">توزيع توضيحي للطلبات الحالية</span></div><div class="barlist">
+    <div class="barrow"><span>بانتظار الموافقة</span><div class="track"><div class="fill" style="width:32%"></div></div><b>8</b></div><div class="barrow"><span>قيد التسعير</span><div class="track"><div class="fill" style="width:24%"></div></div><b>6</b></div><div class="barrow"><span>أوامر شراء</span><div class="track"><div class="fill" style="width:48%"></div></div><b>12</b></div>
+   </div></div>
+  </section>
+  <section id="requests" class="page hidden">
+   <div class="pagehead"><div><h1>طلبات الشراء</h1><p>تسجيل ومراجعة احتياجات الأقسام ومتابعة الموافقات.</p></div><button class="btn primary" onclick="openRequest()">＋ إنشاء طلب شراء</button></div>
+   <div class="notice">تبدأ دورة الشراء بطلب من القسم الطالِب، ثم المراجعة والموافقة، وبعدها جمع عروض الأسعار وإصدار أمر الشراء.</div>
+   <div class="toolbar"><input id="reqSearch" placeholder="ابحث برقم الطلب أو القسم..." oninput="filterTable('reqTable',this.value)"><select onchange="filterStatus('reqTable',this.value)"><option value="">كل الحالات</option><option>بانتظار الموافقة</option><option>تمت الموافقة</option><option>قيد التسعير</option><option>تم إصدار أمر شراء</option></select></div>
+   <div class="panel"><div class="tablewrap"><table id="reqTable"><thead><tr><th>رقم الطلب</th><th>القسم الطالب</th><th>المادة</th><th>الكمية</th><th>تاريخ الطلب</th><th>الأولوية</th><th>الحالة</th></tr></thead><tbody>
+   <tr><td>PR-2026-0148</td><td>الإنتاج</td><td>أغطية ألمنيوم 125mm</td><td>50,000</td><td>27/12/2026</td><td>عالية</td><td><span class="status">بانتظار الموافقة</span></td></tr>
+   <tr><td>PR-2026-0147</td><td>الصيانة</td><td>زيت تشحيم غذائي</td><td>20 لتر</td><td>26/12/2026</td><td>متوسطة</td><td><span class="status green">تمت الموافقة</span></td></tr>
+   <tr><td>PR-2026-0146</td><td>الجودة</td><td>قفازات فحص</td><td>30 صندوق</td><td>25/12/2026</td><td>عادية</td><td><span class="status blue">قيد التسعير</span></td></tr>
+   <tr><td>PR-2026-0145</td><td>الإنتاج</td><td>أكياس لبنة 800غ</td><td>15,000</td><td>24/12/2026</td><td>عالية</td><td><span class="status green">تم إصدار أمر شراء</span></td></tr>
+   </tbody></table></div></div>
+  </section>
+  <section id="orders" class="page hidden">
+   <div class="pagehead"><div><h1>أوامر الشراء</h1><p>متابعة الالتزامات الشرائية والكميات ومواعيد التوريد.</p></div><button class="btn primary" onclick="toast('إنشاء أمر شراء متاح في النسخة التشغيلية القادمة')">＋ أمر شراء جديد</button></div>
+   <div class="cards"><div class="stat"><div class="top">أوامر مفتوحة</div><div class="num">12</div><small>قيد التنفيذ</small></div><div class="stat"><div class="top">توريد جزئي</div><div class="num">03</div><small>بانتظار استكمال الكمية</small></div><div class="stat"><div class="top">مكتملة</div><div class="num">26</div><small>خلال الشهر الحالي</small></div><div class="stat"><div class="top">قيمة الأوامر</div><div class="num">₪ 74,600</div><small>قيمة توضيحية</small></div></div>
+   <div class="panel"><div class="tablewrap"><table><thead><tr><th>رقم الأمر</th><th>المورد</th><th>القيمة</th><th>موعد التوريد</th><th>حالة التوريد</th></tr></thead><tbody><tr><td>PO-2026-0092</td><td>شركة التغليف الحديثة</td><td>₪ 12,500</td><td>30/12/2026</td><td><span class="status blue">قيد التوريد</span></td></tr><tr><td>PO-2026-0091</td><td>مصنع الأمل للبلاستيك</td><td>₪ 8,200</td><td>28/12/2026</td><td><span class="status">توريد جزئي</span></td></tr><tr><td>PO-2026-0090</td><td>شركة الصفاء</td><td>₪ 4,850</td><td>22/12/2026</td><td><span class="status green">مكتمل</span></td></tr></tbody></table></div></div>
+  </section>
+  <section id="suppliers" class="page hidden">
+   <div class="pagehead"><div><h1>الموردون</h1><p>قاعدة بيانات الموردين ومتابعة الاعتماد والأداء.</p></div><button class="btn primary" onclick="toast('إضافة مورد ستتوفر في النسخة التشغيلية')">＋ إضافة مورد</button></div>
+   <div class="toolbar"><input placeholder="ابحث عن مورد..." oninput="filterTable('supTable',this.value)"><select><option>جميع التصنيفات</option><option>مواد تعبئة وتغليف</option><option>مواد خام</option><option>مواد تنظيف</option></select></div>
+   <div class="panel"><div class="tablewrap"><table id="supTable"><thead><tr><th>اسم المورد</th><th>التصنيف</th><th>جهة الاتصال</th><th>التقييم</th><th>الحالة</th></tr></thead><tbody><tr><td>شركة التغليف الحديثة</td><td>مواد تعبئة وتغليف</td><td>قسم المبيعات</td><td>4.7 / 5</td><td><span class="status green">معتمد</span></td></tr><tr><td>مصنع الأمل للبلاستيك</td><td>عبوات وأكياس</td><td>مسؤول الحسابات</td><td>4.2 / 5</td><td><span class="status green">معتمد</span></td></tr><tr><td>شركة الصفاء</td><td>مواد خام</td><td>قسم التوريد</td><td>4.5 / 5</td><td><span class="status green">معتمد</span></td></tr><tr><td>مؤسسة النقاء</td><td>مواد تنظيف غذائية</td><td>المبيعات</td><td>—</td><td><span class="status">تحت التقييم</span></td></tr></tbody></table></div></div>
+  </section>
+  <section id="materials" class="page hidden">
+   <div class="pagehead"><div><h1>المواد والأصناف</h1><p>مرجع موحد للمواد المطلوبة ومواصفاتها ووحدات قياسها.</p></div><button class="btn primary" onclick="toast('إضافة مادة ستتوفر في النسخة التشغيلية')">＋ إضافة مادة</button></div>
+   <div class="toolbar"><input placeholder="ابحث باسم المادة أو رمزها..." oninput="filterTable('matTable',this.value)"></div>
+   <div class="panel"><div class="tablewrap"><table id="matTable"><thead><tr><th>رمز المادة</th><th>اسم المادة</th><th>التصنيف</th><th>الوحدة</th><th>المواصفة الأساسية</th></tr></thead><tbody><tr><td>PK-0125</td><td>غطاء ألمنيوم</td><td>تعبئة وتغليف</td><td>قطعة</td><td>قطر 125mm</td></tr><tr><td>PK-0330</td><td>عبوة بلاستيك</td><td>تعبئة وتغليف</td><td>قطعة</td><td>330ml - PP</td></tr><tr><td>RM-0025</td><td>ملح خشن</td><td>مواد خام</td><td>كغم</td><td>أكياس 25 كغم</td></tr><tr><td>CL-0008</td><td>منظف صناعات غذائية</td><td>مواد تنظيف</td><td>لتر</td><td>عديم الرائحة أو غير مؤثر</td></tr></tbody></table></div></div>
+  </section>
+  <section id="receiving" class="page hidden">
+   <div class="pagehead"><div><h1>الاستلام والفواتير</h1><p>مطابقة الكميات المستلمة مع أمر الشراء والفاتورة.</p></div><button class="btn primary" onclick="toast('تسجيل استلام متاح في النسخة التشغيلية القادمة')">＋ تسجيل استلام</button></div>
+   <div class="notice">في آلية الحفيد المعتمدة، تصل فاتورة المورد مع البضاعة. تتم مراجعة الكمية المستلمة ومطابقتها مع أمر الشراء والفاتورة قبل إغلاق العملية.</div>
+   <div class="panel"><div class="tablewrap"><table><thead><tr><th>رقم الاستلام</th><th>أمر الشراء</th><th>المورد</th><th>الفاتورة</th><th>المطابقة</th><th>الحالة</th></tr></thead><tbody><tr><td>GR-2026-0061</td><td>PO-2026-0090</td><td>شركة الصفاء</td><td>INV-8821</td><td>مطابقة</td><td><span class="status green">مكتمل</span></td></tr><tr><td>GR-2026-0060</td><td>PO-2026-0091</td><td>مصنع الأمل</td><td>INV-8819</td><td>فرق كمية</td><td><span class="status">مراجعة</span></td></tr></tbody></table></div></div>
+  </section>
+  <section id="reports" class="page hidden">
+   <div class="pagehead"><div><h1>التقارير ومؤشرات الأداء</h1><p>قراءة موجزة لأداء المشتريات ومتابعة فرص التحسين.</p></div><button class="btn secondary" onclick="window.print()">طباعة التقرير</button></div>
+   <div class="cards"><div class="stat"><div class="top">متوسط زمن دورة الشراء</div><div class="num">6.4</div><small>يوم عمل - مؤشر تجريبي</small></div><div class="stat"><div class="top">نسبة الالتزام بالتوريد</div><div class="num">92%</div><small>حسب مواعيد التوريد</small></div><div class="stat"><div class="top">نسبة توفير التكاليف</div><div class="num">7.8%</div><small>مقارنة بالعروض الأولية</small></div><div class="stat"><div class="top">تقييم الموردين</div><div class="num">4.4/5</div><small>متوسط التقييم</small></div></div>
+   <div class="panel"><h3 style="margin-bottom:14px">محاور تقييم المورد</h3><div class="barlist"><div class="barrow"><span>جودة المواد</span><div class="track"><div class="fill" style="width:94%"></div></div><b>94%</b></div><div class="barrow"><span>الالتزام بالمواعيد</span><div class="track"><div class="fill" style="width:88%"></div></div><b>88%</b></div><div class="barrow"><span>التنافسية السعرية</span><div class="track"><div class="fill" style="width:82%"></div></div><b>82%</b></div><div class="barrow"><span>سرعة الاستجابة</span><div class="track"><div class="fill" style="width:90%"></div></div><b>90%</b></div></div></div>
+  </section>
+  <footer>AL-HAFEED DAIRY & FOOD PRODUCTS · PURCHASE DEMO · 2026</footer>
+ </div>
+</main>
+</div>
+<div id="modal" class="modalback hidden"><div class="modal"><div class="modalhead"><h2>إنشاء طلب شراء تجريبي</h2><button class="x" onclick="closeModal()">✕</button></div><div class="notice">هذا نموذج للعرض فقط. لن يتم حفظ البيانات أو إرسال الطلب فعلياً.</div>
+<form id="requestForm" onsubmit="submitRequest(event)"><div class="formgrid"><div class="field"><label>القسم الطالب</label><select required><option value="">اختر القسم</option><option>الإنتاج</option><option>الصيانة</option><option>الجودة</option><option>المبيعات</option><option>الإدارة</option></select></div><div class="field"><label>تاريخ الحاجة</label><input type="date" required></div></div>
+<div class="field"><label>اسم المادة / الصنف</label><input placeholder="مثال: أغطية ألمنيوم 125mm" required></div><div class="formgrid"><div class="field"><label>الكمية المطلوبة</label><input type="number" min="1" placeholder="أدخل الكمية" required></div><div class="field"><label>وحدة القياس</label><select><option>قطعة</option><option>كغم</option><option>لتر</option><option>صندوق</option><option>رول</option></select></div></div>
+<div class="formgrid"><div class="field"><label>الأولوية</label><select><option>عادية</option><option>متوسطة</option><option>عالية</option><option>طارئة</option></select></div><div class="field"><label>مرفق / مرجع (اختياري)</label><input placeholder="رقم أو وصف مرجعي"></div></div><div class="field"><label>ملاحظات ومواصفات</label><textarea rows="3" placeholder="أدخل المواصفات المطلوبة أو أي تفاصيل إضافية"></textarea></div><div style="display:flex;justify-content:flex-start;gap:8px"><button class="btn primary" type="submit">إضافة للعرض</button><button class="btn secondary" type="button" onclick="closeModal()">إلغاء</button></div></form></div></div>
+<div class="toast" id="toast"></div>
+<script>
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));document.getElementById('crumb').textContent=document.querySelector('[data-page="'+id+'"]').textContent.trim();}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function openRequest(){document.getElementById('modal').classList.remove('hidden')}
+function closeModal(){document.getElementById('modal').classList.add('hidden')}
+function toast(msg){let t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2600)}
+function submitRequest(e){e.preventDefault();closeModal();e.target.reset();toast('تمت إضافة الطلب للعرض التجريبي بنجاح')}
+function filterTable(id,q){q=q.toLowerCase();document.querySelectorAll('#'+id+' tbody tr').forEach(r=>r.style.display=r.innerText.toLowerCase().includes(q)?'':'none')}
+function filterStatus(id,s){document.querySelectorAll('#'+id+' tbody tr').forEach(r=>r.style.display=!s||r.innerText.includes(s)?'':'none')}
+</script>
+</body></html>
